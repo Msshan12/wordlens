@@ -30,7 +30,7 @@ Requires macOS 12+ and the Xcode Command Line Tools (`xcode-select --install`).
 1. Download or clone this repo.
 2. In Terminal, from the repo folder, run:
    ```bash
-   ./build.sh
+   bash build.sh
    ```
 3. Open `WordLens.app` (you can move it to your Applications folder).
 4. When asked, allow **Accessibility** access in **System Settings → Privacy & Security → Accessibility**, then quit and reopen WordLens. It needs this to read the word you double-clicked.
